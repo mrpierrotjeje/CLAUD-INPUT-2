@@ -1,0 +1,14 @@
+SUPER INPUT BUFFER v1.1.0 (Geode 6.0.0 / Geometry Dash 2.2091)
+
+Un .geode es un ZIP con mod.json + el binario compilado (.dll en Windows).
+Este ZIP contiene el codigo fuente; el .geode se genera compilando con GitHub Actions.
+
+1. Sube estos archivos a tu repositorio de GitHub (src, mod.json, CMakeLists.txt).
+2. Crea el archivo .github/workflows/build.yml (ver abajo) si no existe.
+3. Actions -> Build Mod -> Run workflow -> descarga el artefacto "SuperInputBuffer-geode".
+4. Copia el .geode a Geometry Dash/geode/mods/
+
+IMPORTANTE: la accion de build usa la version de Geode escrita en mod.json ("geode": "6.0.0").
+
+Configuracion dentro del juego: Geode -> Mods -> Super Input Buffer -> Ajustes
+ (preset, ventana 1-80 ticks, duracion del click virtual, P1/P2, modos, solo practica, log).
